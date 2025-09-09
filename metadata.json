@@ -1,0 +1,5 @@
+{
+  "name": "AI Product Shot Generator",
+  "description": "An application that uses AI to transform a simple photo of trousers into a professional product shot featuring a model on a clean white background, ready for an e-commerce website.",
+  "requestFramePermissions": []
+}
